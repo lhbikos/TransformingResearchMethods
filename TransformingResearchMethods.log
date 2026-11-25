@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999996 (TeX Live 2024) (preloaded format=xelatex 2024.8.7)  22 SEP 2026 08:46
+This is XeTeX, Version 3.141592653-2.6-0.999996 (TeX Live 2024) (preloaded format=xelatex 2024.8.7)  25 NOV 2026 11:58
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -839,20 +839,17 @@ LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
 [25]
 
 [26]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
 
 [27]
 
 [28]
+Underfull \vbox (badness 5985) has occurred while \output is active []
+
+
 
 [29]
 
 [30]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
 
 [31]
 
@@ -1711,80 +1708,71 @@ Underfull \hbox (badness 10000) in paragraph at lines 13--15
  []
 
 
-Underfull \hbox (badness 1661) in paragraph at lines 34--40
-[][][][] [] [][] [] [] [] [][][]$\TU/lmr/m/n/10.95 .  URL [][]$[][][][][] [] [] [] [][][][][][][] [] [][][] [] [][][] [] [][][][][] [] [][][] [] [][][][] [] [] [] [][][][][][] [] [][][][][][][][][] [] [][][] [] [][][][][] []
- []
-
-
-Underfull \hbox (badness 7379) in paragraph at lines 52--55
+Underfull \hbox (badness 7379) in paragraph at lines 51--54
 []\TU/lmr/m/n/10.95 GitHub, July 2022a.  URL [][]$[][][][][] [] [] [] [][] [] [][][][][][][][][] [] [][][] [] [] [] [][][][][] [] [][][] [] [][][][][] [] [][][][][][][][][][][][] []
  []
 
 
-Underfull \hbox (badness 1558) in paragraph at lines 61--64
+Underfull \hbox (badness 1558) in paragraph at lines 60--63
 []\TU/lmr/m/n/10.95 Mendeley, June 2022c.  URL [][]$[][][][][] [] [] [] [][] [] [][][][][][][][][] [] [][][] [] [] [] [][][][][] [] [][][] [] [][][][][] [] [][][][][][][][][][][][][][] []
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 66--69
+Underfull \hbox (badness 10000) in paragraph at lines 65--68
 []\TU/lmr/m/n/10.95 Open science, May 2022d.  URL [][]$[][][][][] [] [] [] [][] [] [][][][][][][][][] [] [][][] [] [] [] [][][][][] [] [][][] [] [][][][][] [] [][][][] []
  []
 
 
-Underfull \hbox (badness 5878) in paragraph at lines 76--79
+Underfull \hbox (badness 5878) in paragraph at lines 75--78
 []\TU/lmr/m/n/10.95 RStudio, July 2022f.  URL [][]$[][][][][] [] [] [] [][] [] [][][][][][][][][] [] [][][] [] [] [] [][][][][] [] [][][] [] [][][][][] [] [][][][][][][][][][][][][] []
  []
 
 
 
 [171]
-Underfull \hbox (badness 2088) in paragraph at lines 107--114
+Underfull \hbox (badness 2088) in paragraph at lines 157--164
 []\TU/lmr/m/n/10.95 George Alter and Richard Gonzalez.  Responsible practices for data sharing.  \TU/lmr/m/it/10.95 Amer-
  []
 
 
-Underfull \hbox (badness 2401) in paragraph at lines 107--114
+Underfull \hbox (badness 2401) in paragraph at lines 157--164
 \TU/lmr/m/it/10.95 ican Psychologist\TU/lmr/m/n/10.95 , 73(2):146–156, February 2018.  ISSN 0003-066X.  doi: $[][] [] [][][][] []
- []
-
-Missing character: There is no ‟ (U+201F) in font [lmroman10-regular]:mapping=tex-text;!
-
-Underfull \hbox (badness 1748) in paragraph at lines 148--155
-[]\TU/lmr/m/n/10.95 Mark Appelbaum, Harris Cooper, Rex B. Kline, Evan Mayo-Wilson, Arthur M. Nezu,
- []
-
-
-Underfull \hbox (badness 2486) in paragraph at lines 148--155
-\TU/lmr/m/n/10.95 and Stephen M. Rao.  Journal article reporting standards for quantitative research
- []
-
-
-Underfull \hbox (badness 1917) in paragraph at lines 148--155
-\TU/lmr/m/n/10.95 in psychology: The APA Publications and Communications Board task force report.
- []
-
-
-Underfull \hbox (badness 1917) in paragraph at lines 148--155
-\TU/lmr/m/it/10.95 American Psychologist\TU/lmr/m/n/10.95 , 73(1):3–25, January 2018.  ISSN 0003-066X.  doi: $[][] [] [][][][] []
  []
 
 
 
 [172]
-Underfull \hbox (badness 1297) in paragraph at lines 202--209
-\TU/lmr/m/n/10.95 titative research in psychology: Report of the joint psychological societies preregistra-
+Missing character: There is no ‟ (U+201F) in font [lmroman10-regular]:mapping=tex-text;!
+
+Underfull \hbox (badness 1748) in paragraph at lines 204--210
+[]\TU/lmr/m/n/10.95 Mark Appelbaum, Harris Cooper, Rex B. Kline, Evan Mayo-Wilson, Arthur M. Nezu,
  []
 
 
-Underfull \hbox (badness 2293) in paragraph at lines 202--209
-[][][][] [] [][][][][][][][][][]$\TU/lmr/m/n/10.95 .  URL [][]$[][][][][] [] [] [] [][][][][][][] [] [][][] [] [][][] [] [][][][][] [] [][][] [] [][][][][] [] [] [] [][][][][][] [] [][][][][][][][][] [] [][][] []
+Underfull \hbox (badness 2486) in paragraph at lines 204--210
+\TU/lmr/m/n/10.95 and Stephen M. Rao.  Journal article reporting standards for quantitative research
+ []
+
+
+Underfull \hbox (badness 1917) in paragraph at lines 204--210
+\TU/lmr/m/n/10.95 in psychology: The APA Publications and Communications Board task force report.
+ []
+
+
+Underfull \hbox (badness 1917) in paragraph at lines 204--210
+\TU/lmr/m/it/10.95 American Psychologist\TU/lmr/m/n/10.95 , 73(1):3–25, January 2018.  ISSN 0003-066X.  doi: $[][] [] [][][][] []
  []
 
 
 
 [173]
-Underfull \hbox (badness 1354) in paragraph at lines 285--292
-\TU/lmr/m/it/10.95 chologist\TU/lmr/m/n/10.95 , 38(4):414–423, April 1983.  ISSN 0003-066X.  doi: $[][] [] [][][][] [] [][][][] [][] [][][][] [] [][] [] [] []
+Underfull \hbox (badness 1297) in paragraph at lines 331--337
+\TU/lmr/m/n/10.95 titative research in psychology: Report of the joint psychological societies preregistra-
+ []
+
+
+Underfull \hbox (badness 2293) in paragraph at lines 331--337
+[][][][] [] [][][][][][][][][][]$\TU/lmr/m/n/10.95 .  URL [][]$[][][][][] [] [] [] [][][][][][][] [] [][][] [] [][][] [] [][][][][] [] [][][] [] [][][][][] [] [] [] [][][][][][] [] [][][][][][][][][] [] [][][] []
  []
 
 
@@ -1792,81 +1780,61 @@ Underfull \hbox (badness 1354) in paragraph at lines 285--292
 [174]
 
 [175]
+Underfull \hbox (badness 1354) in paragraph at lines 475--481
+\TU/lmr/m/it/10.95 chologist\TU/lmr/m/n/10.95 , 38(4):414–423, April 1983.  ISSN 0003-066X.  doi: $[][] [] [][][][] [] [][][][] [][] [][][][] [] [][] [] [] []
+ []
+
+
 
 [176]
 
 [177]
-Underfull \hbox (badness 1102) in paragraph at lines 610--617
-[]\TU/lmr/m/n/10.95 Judith L. Gibbons.  Inaugural editorial.  \TU/lmr/m/it/10.95 International Perspectives in Psychology: Re-
- []
-
-
 
 [178]
-Underfull \hbox (badness 1231) in paragraph at lines 655--662
-\TU/lmr/m/it/10.95 ioral Medicine\TU/lmr/m/n/10.95 , 10(1):1–21, December 2022.  ISSN null.  doi: $[][] [] [][][][] [] [][][][][][][][] [] [][][][] []
- []
-
-
-Underfull \hbox (badness 5939) in paragraph at lines 712--719
-[]\TU/lmr/m/n/10.95 Yu-Te Huang and Randolph C. H. Chan.  Effects of sexual orientation conceal-
- []
-
-
-Underfull \hbox (badness 1406) in paragraph at lines 712--719
-\TU/lmr/m/n/10.95 ment on well-being among sexual minorities: How and when does concealment hurt?
- []
-
-
-Underfull \hbox (badness 3690) in paragraph at lines 712--719
-\TU/lmr/m/it/10.95 Journal of Counseling Psychology\TU/lmr/m/n/10.95 , June 2022.  ISSN 0022-0167.  doi: $[][] [] [][][][] []
- []
-
-
 
 [179]
 
 [180]
 
 [181]
-Underfull \hbox (badness 1694) in paragraph at lines 902--909
-[][][][] [][] [][][][] [] [][] [] [] [] [][][]$\TU/lmr/m/n/10.95 .  URL [][]$[][][][][] [] [] [] [][][][][][][] [] [][][] [] [][][] [] [][][][][] [] [][][] [] [][][][] [] [] [] [][][][][][] [] [][][][][][][][][] [] [][][] []
- []
-
-
 
 [182]
-Underfull \hbox (badness 10000) in paragraph at lines 1038--1045
-[] [] [][][][][][] [] [][][][][][][][][] [] [][][] [] [][][][][] [] [][][][] [] [][][][][][] [] [][][][][][][][][][][][][] [] [][][][][] [] [][][][][][][] [] [][][][] [][] [][][][][] [][]
+Underfull \hbox (badness 1102) in paragraph at lines 1001--1007
+[]\TU/lmr/m/n/10.95 Judith L. Gibbons.  Inaugural editorial.  \TU/lmr/m/it/10.95 International Perspectives in Psychology: Re-
  []
 
 
 
 [183]
+Underfull \hbox (badness 3792) in paragraph at lines 1115--1122
+[]\TU/lmr/m/n/10.95 Martin S. Hagger.  Developing an open science ‘mindset’.  \TU/lmr/m/it/10.95 Health Psychology and
+ []
+
+
+Underfull \hbox (badness 6625) in paragraph at lines 1115--1122
+\TU/lmr/m/it/10.95 Behavioral Medicine\TU/lmr/m/n/10.95 , 10(1):1–21, December 2022.  ISSN null.  doi: $[][] [] [][][][] []
+ []
+
+
+Underfull \hbox (badness 2617) in paragraph at lines 1115--1122
+[][][][][][][][] [] [][][][] [] [][][][][][][]$\TU/lmr/m/n/10.95 .  URL [][]$[][][][][] [] [] [] [][][] [] [][][] [] [][] [] [][][][] [] [][][][][][][][] [] [][][][] [] [][][][][][][]$[][].  _eprint:
+ []
+
+
 
 [184]
-Underfull \hbox (badness 6658) in paragraph at lines 1157--1161
-[]\TU/lmr/m/n/10.95 J. Ponterotto.  Qualitative Research Training in Counseling Psychology: A Sur-
+Underfull \hbox (badness 5939) in paragraph at lines 1211--1217
+[]\TU/lmr/m/n/10.95 Yu-Te Huang and Randolph C. H. Chan.  Effects of sexual orientation conceal-
  []
 
 
-Underfull \hbox (badness 2698) in paragraph at lines 1157--1161
-\TU/lmr/m/n/10.95 vey of Directors of Training.  \TU/lmr/m/it/10.95 Teaching of Psychology\TU/lmr/m/n/10.95 , 2005.  URL [][]$[][][][][] [] [] [] [][][] []
+Underfull \hbox (badness 1406) in paragraph at lines 1211--1217
+\TU/lmr/m/n/10.95 ment on well-being among sexual minorities: How and when does concealment hurt?
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1157--1161
-[][][][][][][][][][][][][][][] [] [][][] [] [][][][][] [] [][][][][][][][][][][] [][] [][][][][][][][] [][] [][][][][][][][] [][] [][] [][] [][][][][][][][][][] [][] [] [][] [][] [][] [][] [][] [][][][][][][][][][] []
- []
-
-
-Underfull \hbox (badness 1038) in paragraph at lines 1187--1194
-[]\TU/lmr/m/n/10.95 Robert Rosenthal.  The file drawer problem and tolerance for null results.  \TU/lmr/m/it/10.95 Psychologi-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1196--1203
-[] [] [][][][][][] [] [][][][][][][][][] [] [][][] [] [][][][][] [] [][][][] [] [][][][][][] [] [][][][][][][][][][][][][] [] [][][][][] [] [][][][][][][] [] [][][][] [][] [][][][][] [][]
+Underfull \hbox (badness 3690) in paragraph at lines 1211--1217
+\TU/lmr/m/it/10.95 Journal of Counseling Psychology\TU/lmr/m/n/10.95 , June 2022.  ISSN 0022-0167.  doi: $[][] [] [][][][] []
  []
 
 
@@ -1875,25 +1843,96 @@ Underfull \hbox (badness 10000) in paragraph at lines 1196--1203
 
 [186]
 
-[187])
+[187]
+
+[188]
+
+[189]
+
+[190]
+
+[191]
+Underfull \hbox (badness 1297) in paragraph at lines 1717--1723
+[]\TU/lmr/m/n/10.95 Franklin G. Miller.  Situating research ethics: Revisiting Beecher and Jonas.  In \TU/lmr/m/it/10.95 The
+ []
+
+
+Underfull \hbox (badness 3009) in paragraph at lines 1717--1723
+\TU/lmr/m/it/10.95 ethical challenges of human research\TU/lmr/m/n/10.95 , pages 3–16. Oxford University Press, Novem-
+ []
+
+
+Underfull \hbox (badness 4886) in paragraph at lines 1717--1723
+\TU/lmr/m/n/10.95 ber 2012.  ISBN 978-0-19-989620-2.  doi: $[][] [] [][][][] [] [][][][][][] [] [][][][][] [] [][][][][][][][][][][][][] [] [][][] []
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1732--1738
+[] [] [][][][][][] [] [][][][][][][][][] [] [][][] [] [][][][][] [] [][][][] [] [][][][][][] [] [][][][][][][][][][][][][] [] [][][][][] [] [][][][][][][] [] [][][][] [][] [][][][][] [][]
+ []
+
+
+
+[192]
+
+[193]
+Underfull \hbox (badness 6658) in paragraph at lines 1914--1918
+[]\TU/lmr/m/n/10.95 J. Ponterotto.  Qualitative Research Training in Counseling Psychology: A Sur-
+ []
+
+
+Underfull \hbox (badness 2698) in paragraph at lines 1914--1918
+\TU/lmr/m/n/10.95 vey of Directors of Training.  \TU/lmr/m/it/10.95 Teaching of Psychology\TU/lmr/m/n/10.95 , 2005.  URL [][]$[][][][][] [] [] [] [][][] []
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1914--1918
+[][][][][][][][][][][][][][][] [] [][][] [] [][][][][] [] [][][][][][][][][][][] [][] [][][][][][][][] [][] [][][][][][][][] [][] [][] [][] [][][][][][][][][][] [][] [] [][] [][] [][] [][] [][] [][][][][][][][][][] []
+ []
+
+
+
+[194]
+Underfull \hbox (badness 1038) in paragraph at lines 1988--1994
+[]\TU/lmr/m/n/10.95 Robert Rosenthal.  The file drawer problem and tolerance for null results.  \TU/lmr/m/it/10.95 Psychologi-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1996--2003
+[] [] [][][][][][] [] [][][][][][][][][] [] [][][] [] [][][][][] [] [][][][] [] [][][][][][] [] [][][][][][][][][][][][][] [] [][][][][] [] [][][][][][][] [] [][][][] [][] [][][][][] [][]
+ []
+
+
+
+[195]
+
+[196]
+
+[197]
+
+[198]
+
+[199]
+
+[200])
 
 Package natbib Warning: There were undefined citations.
 
 
 
-[188] (./TransformingResearchMethods.aux)
+[201] (./TransformingResearchMethods.aux)
  ***********
 LaTeX2e <2024-06-01> patch level 2
 L3 programming layer <2024-07-20>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 19018 strings out of 476234
- 356022 string characters out of 5785539
+ 19465 strings out of 476234
+ 375205 string characters out of 5785539
  1971612 words of memory out of 5000000
- 41332 multiletter control sequences out of 15000+600000
- 566486 words of font info for 106 fonts, out of 8000000 for 9000
+ 41777 multiletter control sequences out of 15000+600000
+ 566494 words of font info for 107 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 90i,8n,123p,3291b,890s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 90i,8n,123p,3709b,1185s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on TransformingResearchMethods.pdf (188 pages).
+Output written on TransformingResearchMethods.pdf (201 pages).

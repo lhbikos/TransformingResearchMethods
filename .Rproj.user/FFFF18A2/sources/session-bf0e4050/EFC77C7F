@@ -1,26 +1,26 @@
 {
-    "id": "D13E6A9F",
-    "path": "C:/Users/lhbik/OneDrive/D17/TransformingResearchMethods/01-InternationalizingRM.Rmd",
-    "project_path": "01-InternationalizingRM.Rmd",
+    "id": "EFC77C7F",
+    "path": "C:/Users/lhbik/OneDrive/D17/TransformingResearchMethods/03-TrainingModels.Rmd",
+    "project_path": "03-TrainingModels.Rmd",
     "type": "r_markdown",
     "hash": "0",
     "contents": "",
     "dirty": false,
-    "created": 1790088641634.0,
+    "created": 1795636551078.0,
     "source_on_save": false,
     "relative_order": 5,
     "properties": {
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "16,89",
-        "scrollLine": "0"
+        "cursorPosition": "10,864",
+        "scrollLine": "37"
     },
     "folds": "",
-    "lastKnownWriteTime": 1790089526,
+    "lastKnownWriteTime": 1737690400,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1790089526472,
+    "last_content_update": 1737690400,
     "read_only": false,
     "read_only_alternatives": []
 }
