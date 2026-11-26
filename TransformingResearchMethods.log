@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999996 (TeX Live 2024) (preloaded format=xelatex 2024.8.7)  25 NOV 2026 15:22
+This is XeTeX, Version 3.141592653-2.6-0.999996 (TeX Live 2024) (preloaded format=xelatex 2024.8.7)  26 NOV 2026 07:02
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1876,29 +1876,29 @@ Underfull \hbox (badness 10000) in paragraph at lines 1745--1751
 [192]
 
 [193]
-Underfull \hbox (badness 6658) in paragraph at lines 1927--1931
+Underfull \hbox (badness 6658) in paragraph at lines 1934--1938
 []\TU/lmr/m/n/10.95 J. Ponterotto.  Qualitative Research Training in Counseling Psychology: A Sur-
  []
 
 
-Underfull \hbox (badness 2698) in paragraph at lines 1927--1931
+Underfull \hbox (badness 2698) in paragraph at lines 1934--1938
 \TU/lmr/m/n/10.95 vey of Directors of Training.  \TU/lmr/m/it/10.95 Teaching of Psychology\TU/lmr/m/n/10.95 , 2005.  URL [][]$[][][][][] [] [] [] [][][] []
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1927--1931
+Underfull \hbox (badness 10000) in paragraph at lines 1934--1938
 [][][][][][][][][][][][][][][] [] [][][] [] [][][][][] [] [][][][][][][][][][][] [][] [][][][][][][][] [][] [][][][][][][][] [][] [][] [][] [][][][][][][][][][] [][] [] [][] [][] [][] [][] [][] [][][][][][][][][][] []
  []
 
 
 
 [194]
-Underfull \hbox (badness 1038) in paragraph at lines 2001--2007
+Underfull \hbox (badness 1038) in paragraph at lines 2008--2014
 []\TU/lmr/m/n/10.95 Robert Rosenthal.  The file drawer problem and tolerance for null results.  \TU/lmr/m/it/10.95 Psychologi-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2009--2016
+Underfull \hbox (badness 10000) in paragraph at lines 2016--2023
 [] [] [][][][][][] [] [][][][][][][][][] [] [][][] [] [][][][][] [] [][][][] [] [][][][][][] [] [][][][][][][][][][][][][] [] [][][][][] [] [][][][][][][] [] [][][][] [][] [][][][][] [][]
  []
 
@@ -1928,11 +1928,11 @@ L3 programming layer <2024-07-20>
  ) 
 Here is how much of TeX's memory you used:
  19471 strings out of 476234
- 375484 string characters out of 5785539
+ 375519 string characters out of 5785539
  1971612 words of memory out of 5000000
- 41783 multiletter control sequences out of 15000+600000
- 566494 words of font info for 107 fonts, out of 8000000 for 9000
+ 41785 multiletter control sequences out of 15000+600000
+ 566486 words of font info for 106 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 90i,8n,123p,3664b,1189s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 90i,8n,123p,3664b,1191s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 Output written on TransformingResearchMethods.pdf (201 pages).

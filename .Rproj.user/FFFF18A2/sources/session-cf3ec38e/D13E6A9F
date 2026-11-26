@@ -3,7 +3,7 @@
     "path": "C:/Users/lhbik/OneDrive/D17/TransformingResearchMethods/01-InternationalizingRM.Rmd",
     "project_path": "01-InternationalizingRM.Rmd",
     "type": "r_markdown",
-    "hash": "0",
+    "hash": "1482675032",
     "contents": "",
     "dirty": false,
     "created": 1790088641634.0,
@@ -12,15 +12,15 @@
     "properties": {
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "45,302",
-        "scrollLine": "44"
+        "cursorPosition": "134,830",
+        "scrollLine": "130"
     },
     "folds": "",
-    "lastKnownWriteTime": 1795648925,
+    "lastKnownWriteTime": 1795705286,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1795648926008,
+    "last_content_update": 1795705286345,
     "read_only": false,
     "read_only_alternatives": []
 }

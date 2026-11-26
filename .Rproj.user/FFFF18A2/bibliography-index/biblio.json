@@ -19211,7 +19211,7 @@
                     ]
                 ]
             },
-            "keyword": "Clinicians, Posttraumatic Stress Disorder, Professional Standards, Treatment",
+            "keyword": "Professional Standards, Clinicians, Posttraumatic Stress Disorder, Treatment",
             "note": "Pages: xii, 388",
             "publisher": "The Guilford Press",
             "publisher-place": "New York, NY, US",
@@ -19251,6 +19251,34 @@
             "publisher-place": "New York",
             "title": "Family, Self, and Human Development Across Cultures  Theory and Appli",
             "type": "book"
+        },
+        {
+            "DOI": "10.1037/teo0000217",
+            "ISSN": "2151-3341",
+            "abstract": "The present article critically addresses the colonial character of the dominant psychological approaches to subjective experience in the Latin American context. These approaches are described as imbued with objectivism, dualism, individualism, and disciplinaryism, and are compared with Mesoamerican indigenous conceptions of subjectivity. It is assumed that what we usually call “psychology” is a cultural–historical manifestation of European capitalist modernity that was introduced in America by colonization. This assumption allows a problematization of the decolonial psychological project by suggesting that decolonization demands a break with psychology. Although decolonization is always unfinished and the colonial–postcolonial condition makes subjective experience always already psychologized, subjectivity is also always still resistant to its psychologization for the same reason that it still resists its complete Europeanization. Instead of the notions of hybridism and cultural miscegenation, the article asserts a conflictive coexistence of the colonizing and the colonized in the subjective sphere of Latin American societies and stresses the need to give an anticolonial and, inevitably, antipsychological orientation to decolonial and postcolonial perspectives in psychology. (PsycInfo Database Record (c) 2025 APA, all rights reserved)",
+            "author": [
+                {
+                    "family": "Pavón-Cuéllar",
+                    "given": "David"
+                }
+            ],
+            "container-title": "Journal of Theoretical and Philosophical Psychology",
+            "id": "pavon-cuellar_colonialism_2024",
+            "issue": "3",
+            "issued": {
+                "date-parts": [
+                    [
+                        2024
+                    ]
+                ]
+            },
+            "keyword": "Colonialism, Decolonization, Dualism, Indigenous Populations, Individualism, Modernization, Psychology, Society, Subjectivity",
+            "page": "191-202",
+            "publisher": "Educational Publishing Foundation",
+            "publisher-place": "US",
+            "title": "Colonialism, subjectivity, and psychology in Latin America",
+            "type": "article-journal",
+            "volume": "44"
         }
     ],
     "project_biblios": [
